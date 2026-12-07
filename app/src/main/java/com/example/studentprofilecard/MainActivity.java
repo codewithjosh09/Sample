@@ -36,10 +36,10 @@ public class MainActivity extends AppCompatActivity {
             String email = etEmail.getText().toString().trim();
 
             // Validation: no field may be empty
-            if (name.isEmpty() || course.isEmpty() || year.isEmpty() || email.isEmpty()) {
-                Toast.makeText(this, "Please fill in all fields", Toast.LENGTH_SHORT).show();
-                return;
-            }
+//            if (name.isEmpty() || course.isEmpty() || year.isEmpty() || email.isEmpty()) {
+//                Toast.makeText(this, "Please fill in all fields", Toast.LENGTH_SHORT).show();
+//                return;
+//            }
 
             // Explicit Intent: open ProfileActivity and pass the four values
             Intent intent = new Intent(MainActivity.this, ProfileActivity.class);
